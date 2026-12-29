@@ -1,0 +1,10 @@
+session,event,screen
+A,launch,Home
+A,push,Cart
+A,push,Checkout
+A,back,Home
+A,back,EXIT
+B,launch,Shop
+B,push,Shop
+B,back,Shop
+B,back,EXIT
